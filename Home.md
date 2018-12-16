@@ -27,3 +27,9 @@ cypress open
 
 ## Database
 * [Hasura - GraphQL Engine for Postgres](https://github.com/hasura/graphql-engine)
+* [PostgREST - REST API for Postgres](https://github.com/PostgREST/postgrest)
+* [TypeORM](https://github.com/typeorm/typeorm)
+* [Prisma](https://github.com/prisma/prisma)
+
+## Pen Test
+* [sqlmap](https://github.com/sqlmapproject/sqlmap)

@@ -7,3 +7,5 @@
 * [mdx](https://github.com/mdx-js/mdx)
 * [docz - document your things!](https://github.com/pedronauck/docz)
 * [React Spring](https://github.com/react-spring/react-spring)
+* [pixi.js](https://github.com/pixijs/pixi.js)
+* [React + Pixi](https://github.com/Izzimach/react-pixi)

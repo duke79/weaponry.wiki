@@ -5,17 +5,20 @@
 ### Python
 * [Poetry](https://github.com/sdispater/poetry)
 * [SkPy](https://github.com/Terrance/SkPy)
+
 ### [Rust](https://github.com/rust-lang/cargo)
 * [Logos - create Lexers](https://github.com/maciejhirsz/logos)
 * [Go](https://github.com/gin-gonic/gin)
 
 ## WEB
-* [cypress - browser tests](https://github.com/cypress-io/cypress) 
+* [***cypress - browser tests***](https://github.com/cypress-io/cypress) 
 ```
 npm i cypress -g
 cypress open
 ```
+* [WebAssembly](https://github.com/mbasso/awesome-wasm)
 ### React
+* [***React Context API***](https://medium.freecodecamp.org/replacing-redux-with-the-new-react-context-api-8f5d01a00e8c)
 * [mdx](https://github.com/mdx-js/mdx)
 * [docz - document your things!](https://github.com/pedronauck/docz)
 * [React Spring](https://github.com/react-spring/react-spring)

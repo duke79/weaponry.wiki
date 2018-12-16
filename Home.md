@@ -3,6 +3,12 @@
 ### [Rust](https://github.com/rust-lang/cargo)
 * [Logos - create Lexers](https://github.com/maciejhirsz/logos)
 
+## WEB
+* [cypress - browser tests](https://github.com/cypress-io/cypress) 
+```
+npm i cypress -g
+cypress open
+```
 ### React
 * [mdx](https://github.com/mdx-js/mdx)
 * [docz - document your things!](https://github.com/pedronauck/docz)

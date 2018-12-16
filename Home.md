@@ -30,6 +30,7 @@ cypress open
 
 ## Server
 * [Sanic](https://github.com/huge-success/sanic)
+* [Falcon](https://github.com/falconry/falcon)
 
 ## Database
 * [Hasura - GraphQL Engine for Postgres](https://github.com/hasura/graphql-engine)

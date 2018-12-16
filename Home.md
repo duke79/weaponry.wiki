@@ -2,6 +2,9 @@
 
 ## Native
 
+### C++
+* [Catch2](https://github.com/catchorg/Catch2)
+
 ### Python
 * [Poetry](https://github.com/sdispater/poetry)
 * [SkPy](https://github.com/Terrance/SkPy)
@@ -25,6 +28,9 @@ cypress open
 * [pixi.js](https://github.com/pixijs/pixi.js)
 * [React + Pixi](https://github.com/Izzimach/react-pixi)
 
+## Server
+* [Sanic](https://github.com/huge-success/sanic)
+
 ## Database
 * [Hasura - GraphQL Engine for Postgres](https://github.com/hasura/graphql-engine)
 * [PostgREST - REST API for Postgres](https://github.com/PostgREST/postgrest)
@@ -32,6 +38,7 @@ cypress open
 * [Prisma](https://github.com/prisma/prisma)
 * [GUN](https://github.com/amark/gun)
 * [RxDB](https://github.com/pubkey/rxdb)
+* [dGraph](https://github.com/dgraph-io/dgraph)
 
 ## Pen Test
 * [sqlmap](https://github.com/sqlmapproject/sqlmap)

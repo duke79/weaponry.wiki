@@ -30,6 +30,8 @@ cypress open
 * [PostgREST - REST API for Postgres](https://github.com/PostgREST/postgrest)
 * [TypeORM](https://github.com/typeorm/typeorm)
 * [Prisma](https://github.com/prisma/prisma)
+* [GUN](https://github.com/amark/gun)
+* [RxDB](https://github.com/pubkey/rxdb)
 
 ## Pen Test
 * [sqlmap](https://github.com/sqlmapproject/sqlmap)

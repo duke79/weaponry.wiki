@@ -12,6 +12,7 @@ Check the [reference](https://devdocs.io/).
 * [SkPy](https://github.com/Terrance/SkPy)
 * [Flexx](https://github.com/flexxui/flexx)
 * [Remi](https://github.com/dddomodossola/remi)
+* [Kivy](https://github.com/kivy/kivy)
 
 ### [Rust](https://github.com/rust-lang/cargo)
 * [Logos - create Lexers](https://github.com/maciejhirsz/logos)

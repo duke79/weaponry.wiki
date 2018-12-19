@@ -10,6 +10,7 @@ Check the [reference](https://devdocs.io/).
 ### Python
 * [Poetry](https://github.com/sdispater/poetry)
 * [SkPy](https://github.com/Terrance/SkPy)
+* [Flexx](https://github.com/flexxui/flexx)
 
 ### [Rust](https://github.com/rust-lang/cargo)
 * [Logos - create Lexers](https://github.com/maciejhirsz/logos)

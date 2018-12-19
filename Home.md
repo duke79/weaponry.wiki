@@ -6,6 +6,7 @@ Check the [reference](https://devdocs.io/).
 
 ### C++
 * [Catch2](https://github.com/catchorg/Catch2/blob/master/docs/why-catch.md#top)
+* [QtWebEngine](https://github.com/qt/qtwebengine)
 
 ### Python
 * [Poetry](https://github.com/sdispater/poetry)

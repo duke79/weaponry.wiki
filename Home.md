@@ -14,7 +14,7 @@ Check the [reference](https://devdocs.io/).
 * [Flexx](https://github.com/flexxui/flexx)
 * [Remi](https://github.com/dddomodossola/remi)
 * [Kivy](https://github.com/kivy/kivy)
-* [PyJS](https://github.com/pyjs/pyjs)
+* [PyJS](https://github.com/pyjs/pyjs/wiki/GettingStarted)
 
 ### [Rust](https://github.com/rust-lang/cargo)
 * [Logos - create Lexers](https://github.com/maciejhirsz/logos)

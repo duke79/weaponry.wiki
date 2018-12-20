@@ -40,6 +40,7 @@ cypress open
 * [React Spring](https://github.com/react-spring/react-spring)
 * [pixi.js](https://github.com/pixijs/pixi.js)
 * [React + Pixi](https://github.com/Izzimach/react-pixi)
+* [Production Server](https://medium.freecodecamp.org/i-built-this-now-what-how-to-deploy-a-react-app-on-a-digitalocean-droplet-662de0fe3f48)
 
 ### Server
 * [Sanic](https://github.com/huge-success/sanic)

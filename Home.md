@@ -27,6 +27,7 @@ npm i cypress -g
 cypress open
 ```
 * [WebAssembly](https://github.com/mbasso/awesome-wasm)
+* [Service Workers](https://developers.google.com/web/fundamentals/primers/service-workers/?hl=en)
 
 ### Markdown
 * [Marked](https://github.com/markedjs/marked)

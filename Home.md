@@ -21,6 +21,7 @@ Check the [reference](https://devdocs.io/).
 * [cefpython](https://github.com/cztomczak/cefpython)
 * [electron-python](https://github.com/fyears/electron-python-example)
 * [PySide](https://pypi.org/project/PySide)
+  * [1.0.7](https://srinikom.github.io/pyside-docs/PySide/QtGui/QMainWindow.html)
 
 ### [Rust](https://github.com/rust-lang/cargo)
 * [Logos - create Lexers](https://github.com/maciejhirsz/logos)

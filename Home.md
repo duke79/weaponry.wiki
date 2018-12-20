@@ -44,7 +44,13 @@ cypress open
 * [Sanic](https://github.com/huge-success/sanic)
 * [Falcon](https://github.com/falconry/falcon)
 
-## Database
+## Storage
+
+### Browser
+* [IndexedDB](https://stackoverflow.com/questions/5924485/how-is-indexeddb-conceptually-different-from-html5-local-storage)
+* [Application Cache](https://developer.mozilla.org/en-US/docs/Web/HTML/Using_the_application_cache)
+
+### Native
 * [Hasura - GraphQL Engine for Postgres](https://github.com/hasura/graphql-engine)
 * [PostgREST - REST API for Postgres](https://github.com/PostgREST/postgrest)
 * [TypeORM](https://github.com/typeorm/typeorm)

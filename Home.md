@@ -15,6 +15,8 @@ Check the [reference](https://devdocs.io/).
 * [Remi](https://github.com/dddomodossola/remi)
 * [Kivy](https://github.com/kivy/kivy)
 * [PyJS](https://github.com/pyjs/pyjs/wiki/GettingStarted)
+* [Sciter](https://github.com/sciter-sdk/pysciter/)
+* [cefpython](https://github.com/cztomczak/cefpython)
 
 ### [Rust](https://github.com/rust-lang/cargo)
 * [Logos - create Lexers](https://github.com/maciejhirsz/logos)

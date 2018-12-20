@@ -20,6 +20,7 @@ Check the [reference](https://devdocs.io/).
 * [Sciter](https://github.com/sciter-sdk/pysciter/)
 * [cefpython](https://github.com/cztomczak/cefpython)
 * [electron-python](https://github.com/fyears/electron-python-example)
+* [PySide](https://pypi.org/project/PySide)
 
 ### [Rust](https://github.com/rust-lang/cargo)
 * [Logos - create Lexers](https://github.com/maciejhirsz/logos)

@@ -19,6 +19,7 @@ Check the [reference](https://devdocs.io/).
 * [PyJS](https://github.com/pyjs/pyjs/wiki/GettingStarted)
 * [Sciter](https://github.com/sciter-sdk/pysciter/)
 * [cefpython](https://github.com/cztomczak/cefpython)
+* [electron-python](https://github.com/fyears/electron-python-example)
 
 ### [Rust](https://github.com/rust-lang/cargo)
 * [Logos - create Lexers](https://github.com/maciejhirsz/logos)

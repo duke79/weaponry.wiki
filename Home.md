@@ -40,7 +40,7 @@ cypress open
 * [pixi.js](https://github.com/pixijs/pixi.js)
 * [React + Pixi](https://github.com/Izzimach/react-pixi)
 
-## Server
+### Server
 * [Sanic](https://github.com/huge-success/sanic)
 * [Falcon](https://github.com/falconry/falcon)
 

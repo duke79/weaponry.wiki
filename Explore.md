@@ -14,6 +14,7 @@ Check the [reference](https://devdocs.io/).
   * [ToggleComment](https://github.com/munyabe/ToggleComment)
   * [TrailingWhitespace](https://github.com/madskristensen/TrailingWhitespace)
   * [graphical-debugging](https://github.com/awulkiew/graphical-debugging)
+  * [StackTraceExplorer](https://github.com/sboulema/StackTraceExplorer)
 * [Debug Interface Access SDK](https://docs.microsoft.com/en-in/visualstudio/debugger/debug-interface-access/debug-interface-access-sdk?view=vs-2017)
 * [VS Debugging Options](https://docs.microsoft.com/en-in/visualstudio/debugger/index?view=vs-2017)
 * [StackTrace](System.Environment.StackTrace)

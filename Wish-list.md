@@ -2,6 +2,7 @@
 [1](https://stackoverflow.com/questions/812458/is-there-a-way-to-automatically-generate-the-data-flow-diagrams-and-flowcharts)
   * [Papers](https://patents.google.com/patent/US7882490B2/en),
 [1](https://ieeexplore.ieee.org/document/634835)
-  * Interesting Tools
+  * Interesting
     * [Smart Draw](https://www.smartdraw.com/data-flow-diagram/)
-  * [What sorcery is this?!](https://docs.microsoft.com/en-in/visualstudio/debugger/intellitrace?view=vs-2017)
+    * [What sorcery is this?!](https://docs.microsoft.com/en-in/visualstudio/debugger/intellitrace?view=vs-2017)
+  * [VS SDK](https://docs.microsoft.com/en-in/visualstudio/debugger/debug-interface-access/debug-interface-access-sdk?view=vs-2017)

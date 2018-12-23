@@ -8,6 +8,9 @@ Check the [reference](https://devdocs.io/).
 * [.NET](https://www.tutorialspoint.com/asp.net_core/)
 * [VS Extension](https://docs.microsoft.com/en-us/visualstudio/extensibility/starting-to-develop-visual-studio-extensions?view=vs-2017)
   * [Viasfora](https://github.com/tomasr/viasfora/)
+  * [ExtensibilityTools](https://github.com/madskristensen/ExtensibilityTools)
+  * [ToggleComment](https://github.com/munyabe/ToggleComment)
+  * [TrailingWhitespace](https://github.com/madskristensen/TrailingWhitespace)
 
 ### C++
 * [Catch2](https://github.com/catchorg/Catch2/blob/master/docs/why-catch.md#top)

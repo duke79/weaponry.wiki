@@ -16,6 +16,7 @@ Check the [reference](https://devdocs.io/).
   * [graphical-debugging](https://github.com/awulkiew/graphical-debugging)
 * [Debug Interface Access SDK](https://docs.microsoft.com/en-in/visualstudio/debugger/debug-interface-access/debug-interface-access-sdk?view=vs-2017)
 * [VS Debugging Options](https://docs.microsoft.com/en-in/visualstudio/debugger/index?view=vs-2017)
+* [StackTrace](System.Environment.StackTrace)
 
 ### C++
 * [Catch2](https://github.com/catchorg/Catch2/blob/master/docs/why-catch.md#top)

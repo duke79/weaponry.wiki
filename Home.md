@@ -27,7 +27,10 @@ Check the [reference](https://devdocs.io/).
 ### [Rust](https://github.com/rust-lang/cargo)
 * [Logos - create Lexers](https://github.com/maciejhirsz/logos)
 * [Go](https://github.com/gin-gonic/gin)
-* [with C++](https://github.com/rillian/rust-ffi/)
+* [with C++](https://github.com/rillian/rust-ffi/), 
+[1](https://github.com/servo/rust-bindgen),
+[2](https://github.com/rust-qt/cpp_to_rust),
+[3](https://github.com/eqrion/cbindgen)
 
 ## WEB
 * [***cypress - browser tests***](https://github.com/cypress-io/cypress) 

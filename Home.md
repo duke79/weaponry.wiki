@@ -33,6 +33,7 @@ Check the [reference](https://devdocs.io/).
 npm i cypress -g
 cypress open
 ```
+* [os.js](https://github.com/os-js/OS.js)
 * [WebAssembly](https://github.com/mbasso/awesome-wasm)
 * [Service Workers](https://developers.google.com/web/fundamentals/primers/service-workers/?hl=en)
 

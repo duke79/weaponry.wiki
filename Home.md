@@ -11,6 +11,7 @@ Check the [reference](https://devdocs.io/).
   * [ExtensibilityTools](https://github.com/madskristensen/ExtensibilityTools)
   * [ToggleComment](https://github.com/munyabe/ToggleComment)
   * [TrailingWhitespace](https://github.com/madskristensen/TrailingWhitespace)
+  * [graphical-debugging](https://github.com/awulkiew/graphical-debugging)
 
 ### C++
 * [Catch2](https://github.com/catchorg/Catch2/blob/master/docs/why-catch.md#top)

@@ -12,6 +12,7 @@ Check the [reference](https://devdocs.io/).
   * [ToggleComment](https://github.com/munyabe/ToggleComment)
   * [TrailingWhitespace](https://github.com/madskristensen/TrailingWhitespace)
   * [graphical-debugging](https://github.com/awulkiew/graphical-debugging)
+* [VS Debugging Options](https://docs.microsoft.com/en-in/visualstudio/debugger/index?view=vs-2017)
 
 ### C++
 * [Catch2](https://github.com/catchorg/Catch2/blob/master/docs/why-catch.md#top)

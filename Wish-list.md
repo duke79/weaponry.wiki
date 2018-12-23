@@ -8,3 +8,4 @@
     * [What sorcery is this?!](https://docs.microsoft.com/en-in/visualstudio/debugger/intellitrace?view=vs-2017)
   * [VS SDK](https://docs.microsoft.com/en-in/visualstudio/debugger/debug-interface-access/debug-interface-access-sdk?view=vs-2017)
 * [Call Stack](https://eli.thegreenplace.net/2015/programmatic-access-to-the-call-stack-in-c/)
+  * [libunwind](http://www.nongnu.org/libunwind)

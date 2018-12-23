@@ -19,16 +19,18 @@ Check the [reference](https://devdocs.io/).
 
 ### Python
 * [Poetry](https://github.com/sdispater/poetry)
-* [SkPy](https://github.com/Terrance/SkPy)
-* [Flexx](https://github.com/flexxui/flexx)
-* [Remi](https://github.com/dddomodossola/remi)
-* [Kivy](https://github.com/kivy/kivy)
-* [PyJS](https://github.com/pyjs/pyjs/wiki/GettingStarted)
-* [Sciter](https://github.com/sciter-sdk/pysciter/)
-* [cefpython](https://github.com/cztomczak/cefpython)
-* [electron-python](https://github.com/fyears/electron-python-example)
-* [PySide](https://pypi.org/project/PySide)
+* GUI
+  * [SkPy](https://github.com/Terrance/SkPy)
+  * [Flexx](https://github.com/flexxui/flexx)
+  * [Remi](https://github.com/dddomodossola/remi)
+  * [Kivy](https://github.com/kivy/kivy)
+  * [PyJS](https://github.com/pyjs/pyjs/wiki/GettingStarted)
+  * [Sciter](https://github.com/sciter-sdk/pysciter/)
+  * [cefpython](https://github.com/cztomczak/cefpython)
+  * [electron-python](https://github.com/fyears/electron-python-example)
+  * [PySide](https://pypi.org/project/PySide)
   * [1.0.7](https://srinikom.github.io/pyside-docs/PySide/QtGui/QMainWindow.html)
+* [Profiling](https://docs.python.org/2/library/profile.html)
 
 ### [Rust](https://github.com/rust-lang/cargo)
 * [Logos - create Lexers](https://github.com/maciejhirsz/logos)

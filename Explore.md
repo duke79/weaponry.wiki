@@ -23,7 +23,7 @@ Check the [reference](https://devdocs.io/).
 * [Catch2](https://github.com/catchorg/Catch2/blob/master/docs/why-catch.md#top)
 * [QtWebEngine](https://github.com/qt/qtwebengine)
 
-### Python
+### [Python](https://www.probytes.net/blog/python-projects-made-impact-lately/)
 * [Poetry](https://github.com/sdispater/poetry)
 * GUI
   * [SkPy](https://github.com/Terrance/SkPy)

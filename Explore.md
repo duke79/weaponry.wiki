@@ -47,6 +47,7 @@ Check the [reference](https://devdocs.io/).
 [3](https://github.com/eqrion/cbindgen)
 
 ## WEB
+* [python](https://github.com/brython-dev/brython) 
 * [***cypress - browser tests***](https://github.com/cypress-io/cypress) 
 ```
 npm i cypress -g

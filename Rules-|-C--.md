@@ -12,3 +12,8 @@
   * `void` zero
 [1](https://www.quora.com/Does-the-keyword-void-in-C-language-have-memory)
   * `w_char` 2 or 4 bytes
+* **Data Type modifiers**
+  * `signed`
+  * `unsigned`
+  * `short`
+  * `long`

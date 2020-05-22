@@ -1,16 +1,17 @@
-# Faltu ka gyan | WIP
+*Faltu ka gyan | WIP*
 
-## JS
+# JS
 
 [Ref](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
 
-### [Just In Time compilation](https://en.wikipedia.org/wiki/Just-in-time_compilation)
+## [Just In Time compilation](https://en.wikipedia.org/wiki/Just-in-time_compilation)
+> Deep dive -> [**Execution**](https://en.wikipedia.org/wiki/Execution_(computing))
 
 AOT & Interpretation
 
 dynamic compilation
 * **adaptive optimization**
-* *dynamic recompilation**
+* **dynamic recompilation**
 * **microarchitecture-specific speedups**
 
 ```

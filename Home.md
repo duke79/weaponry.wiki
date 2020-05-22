@@ -1,1 +1,7 @@
-Welcome to the weaponry wiki!
+# Faltu ka gyan | WIP
+
+## JS
+
+[Ref](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
+
+> Just In Time compilation

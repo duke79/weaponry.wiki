@@ -41,6 +41,14 @@ function sayHello() {
 sayHello()();
 ```
 
+##  prototype-based
+## multi-paradigm
+## single-threaded
+## dynamic language
+## supporting object-oriented
+## imperative
+## declarative (e.g. functional programming) styles
+
 ## Remember
 * `function()` is an object
 * "a" + "b" === "ab"
